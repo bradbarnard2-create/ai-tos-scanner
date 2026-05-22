@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI ToS Scanner</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>AI ToS Scanner</h1>
+      <p class="subtitle">Plain-English risks before you click Agree.</p>
+    </header>
+
+    <div class="actions">
+      <button id="scanBtn">Scan this page</button>
+      <button id="optionsBtn" class="link" type="button">Set API key</button>
+    </div>
+
+    <div id="status" class="status hidden" aria-live="polite"></div>
+
+    <section id="report" class="report hidden">
+      <div class="risk-row">
+        <span class="risk-label">Overall risk</span>
+        <span id="riskBadge" class="risk-badge">—</span>
+      </div>
+      <p id="summary" class="summary"></p>
+      <h2 class="findings-header">Top concerns</h2>
+      <ol id="findings" class="findings"></ol>
+    </section>
+
+    <footer class="disclaimer">
+      <strong>Heads up:</strong> AI can make mistakes. This is not legal advice.
+      Read the parts that matter to you, and ask a real lawyer for anything important.
+    </footer>
+  </main>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
